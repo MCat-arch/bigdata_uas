@@ -1,0 +1,58 @@
+{
+  "generated_utc": "2026-12-07T03:23:35+00:00",
+  "counts": {
+    "train_core": 13248,
+    "validation": 2308,
+    "test": 3873
+  },
+  "null_feature_vectors": {
+    "train_core": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "numeric_features": [
+    "gross_square_feet",
+    "numfloors",
+    "property_age",
+    "lotarea",
+    "zip_price_index_oof",
+    "dist_midtown_km",
+    "dist_wall_street_km",
+    "family_type"
+  ],
+  "categorical_features": [
+    "borough_name"
+  ],
+  "feature_order_note": "Urutan fitur: numeric_features diikuti kolom one-hot borough. family_type tetap ordinal 1/2/3 tanpa one-hot.",
+  "median_imputation_values": {
+    "gross_square_feet": 1800.0,
+    "numfloors": 2.0,
+    "property_age": 91.0,
+    "lotarea": 2500.0,
+    "zip_price_index_oof": 100.0,
+    "dist_midtown_km": 16.297143440208522,
+    "dist_wall_street_km": 15.250524658805606,
+    "family_type": 1.0
+  },
+  "borough_labels": [
+    "Queens",
+    "Brooklyn",
+    "Staten Island",
+    "Bronx",
+    "Manhattan"
+  ],
+  "assembler_inputs": [
+    "gross_square_feet",
+    "numfloors",
+    "property_age",
+    "lotarea",
+    "zip_price_index_oof",
+    "dist_midtown_km",
+    "dist_wall_street_km",
+    "family_type",
+    "borough_name_ohe"
+  ],
+  "vector_size": 14,
+  "seed": 42,
+  "validation_fraction": 0.15
+}

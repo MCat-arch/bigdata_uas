@@ -1,0 +1,351 @@
+26/12/07 03:27:39 WARN Utils: Your hostname, ThinkPadT470 resolves to a loopback address: 127.0.1.1; using 172.27.220.74 instead (on interface eth0)
+26/12/07 03:27:39 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/07 03:27:41 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-07 10:28:07,946 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.57, 'device': 'cpu', 'gamma': 0.051, 'learning_rate': 0.0565, 'max_depth': 8, 'min_child_weight': 5, 'reg_alpha': 2.222, 'reg_lambda': 2.954, 'subsample': 0.736, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 225}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:28:18,259 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:28:19] Task 1 got rank 1[10:28:19] Task 2 got rank 2
+
+[10:28:19] Task 0 got rank 0
+[10:28:19] Task 3 got rank 3
+2026-12-07 10:28:27,483 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:28:29,575 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:30,152 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:30,651 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:31,219 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:31,789 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:32,489 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:33,037 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:33,571 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:34,248 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.753, 'device': 'cpu', 'gamma': 0.013, 'learning_rate': 0.0495, 'max_depth': 3, 'min_child_weight': 2, 'reg_alpha': 0.597, 'reg_lambda': 3.424, 'subsample': 0.727, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 232}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:28:35,181 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:28:36] Task 2 got rank 2
+[10:28:36] Task 0 got rank 0[10:28:36] Task 1 got rank 1
+
+[10:28:36] Task 3 got rank 3
+2026-12-07 10:28:39,705 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:28:40,243 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:40,571 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:40,971 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:41,322 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:41,739 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:42,102 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:42,509 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:42,905 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:43,364 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.935, 'device': 'cpu', 'gamma': 0.379, 'learning_rate': 0.0437, 'max_depth': 6, 'min_child_weight': 10, 'reg_alpha': 0.479, 'reg_lambda': 2.402, 'subsample': 0.747, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 425}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:28:44,880 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:28:45] Task 1 got rank 1
+[10:28:45] Task 3 got rank 3
+[10:28:45] Task 2 got rank 2
+[10:28:45] Task 0 got rank 0
+2026-12-07 10:28:55,242 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:28:55,743 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:56,018 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:56,365 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:56,716 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:57,080 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:57,595 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:58,116 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:58,835 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:28:59,527 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.69, 'device': 'cpu', 'gamma': 0.179, 'learning_rate': 0.0212, 'max_depth': 9, 'min_child_weight': 6, 'reg_alpha': 1.032, 'reg_lambda': 1.69, 'subsample': 0.686, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 420}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:29:00,533 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:29:01] Task 0 got rank 0
+[10:29:01] Task 1 got rank 1[10:29:01] Task 3 got rank 3
+
+[10:29:01] Task 2 got rank 2
+2026-12-07 10:29:16,146 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:29:16,865 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:17,995 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:18,370 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:18,717 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:19,092 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:19,668 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:20,218 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:20,822 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:21,493 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.689, 'device': 'cpu', 'gamma': 0.276, 'learning_rate': 0.0112, 'max_depth': 7, 'min_child_weight': 2, 'reg_alpha': 2.488, 'reg_lambda': 3.283, 'subsample': 0.991, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 670}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:29:22,366 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:29:23] Task 2 got rank 2
+[10:29:23] Task 0 got rank 0
+[10:29:23] Task 3 got rank 3
+[10:29:23] Task 1 got rank 1
+2026-12-07 10:29:42,904 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:29:43,565 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:43,960 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:44,310 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:44,709 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:45,088 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:45,673 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:46,248 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:46,880 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:29:47,473 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.831, 'device': 'cpu', 'gamma': 0.387, 'learning_rate': 0.1031, 'max_depth': 4, 'min_child_weight': 12, 'reg_alpha': 2.956, 'reg_lambda': 4.349, 'subsample': 0.674, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 791}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:29:48,052 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:29:49] Task 2 got rank 2[10:29:49] Task 0 got rank 0
+
+[10:29:49] Task 1 got rank 1
+[10:29:49] Task 3 got rank 3
+2026-12-07 10:30:01,341 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:30:01,791 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:02,080 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:02,335 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:02,647 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:02,949 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:03,366 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:03,792 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:04,287 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:04,813 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.682, 'device': 'cpu', 'gamma': 0.185, 'learning_rate': 0.1045, 'max_depth': 5, 'min_child_weight': 8, 'reg_alpha': 0.629, 'reg_lambda': 1.701, 'subsample': 0.872, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 589}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:30:05,490 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:30:06] Task 1 got rank 1
+[10:30:06] Task 0 got rank 0
+[10:30:06] Task 2 got rank 2
+[10:30:06] Task 3 got rank 3
+2026-12-07 10:30:17,076 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:30:17,489 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:17,800 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:18,066 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:18,366 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:18,666 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:19,139 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:19,652 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:20,130 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:20,618 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.767, 'device': 'cpu', 'gamma': 0.122, 'learning_rate': 0.1264, 'max_depth': 3, 'min_child_weight': 10, 'reg_alpha': 1.387, 'reg_lambda': 1.715, 'subsample': 0.872, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 863}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:30:21,320 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:30:22] Task 0 got rank 0[10:30:22] Task 1 got rank 1
+
+[10:30:22] Task 3 got rank 3
+[10:30:22] Task 2 got rank 2
+2026-12-07 10:30:32,730 INFO XGBoost-PySpark: _fit Finished xgboost training!
+26/12/07 03:30:33 WARN DAGScheduler: Broadcasting large task binary with size 1051.5 KiB
+2026-12-07 10:30:33,169 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:33 WARN DAGScheduler: Broadcasting large task binary with size 1051.5 KiB
+2026-12-07 10:30:33,443 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:33 WARN DAGScheduler: Broadcasting large task binary with size 1051.5 KiB
+2026-12-07 10:30:33,725 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:33 WARN DAGScheduler: Broadcasting large task binary with size 1051.8 KiB
+2026-12-07 10:30:33,996 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:34 WARN DAGScheduler: Broadcasting large task binary with size 1051.5 KiB
+2026-12-07 10:30:34,383 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:34 WARN DAGScheduler: Broadcasting large task binary with size 1051.5 KiB
+2026-12-07 10:30:35,039 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:35 WARN DAGScheduler: Broadcasting large task binary with size 1051.5 KiB
+2026-12-07 10:30:35,506 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:30:35 WARN DAGScheduler: Broadcasting large task binary with size 1051.8 KiB
+2026-12-07 10:30:35,983 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:30:36,397 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.921, 'device': 'cpu', 'gamma': 0.388, 'learning_rate': 0.1226, 'max_depth': 7, 'min_child_weight': 4, 'reg_alpha': 0.687, 'reg_lambda': 0.644, 'subsample': 0.89, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 904}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:30:37,075 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:30:38] Task 1 got rank 1
+[10:30:38] Task 2 got rank 2
+[10:30:38] Task 3 got rank 3
+[10:30:38] Task 0 got rank 0
+2026-12-07 10:31:05,019 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:31:05,963 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:06,371 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:06,761 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:07,091 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:07,449 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:08,131 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:08,864 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:09,632 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:10,320 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.784, 'device': 'cpu', 'gamma': 0.359, 'learning_rate': 0.0235, 'max_depth': 3, 'min_child_weight': 4, 'reg_alpha': 0.638, 'reg_lambda': 2.747, 'subsample': 0.97, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 474}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:31:10,951 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:31:12] Task 1 got rank 1[10:31:12] Task 2 got rank 2
+
+[10:31:12] Task 0 got rank 0
+[10:31:12] Task 3 got rank 3
+2026-12-07 10:31:18,133 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:31:18,572 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:18,806 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:19,036 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:19,314 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:19,585 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:19,990 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:20,345 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:20,722 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:21,070 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.623, 'device': 'cpu', 'gamma': 0.281, 'learning_rate': 0.1098, 'max_depth': 6, 'min_child_weight': 3, 'reg_alpha': 0.788, 'reg_lambda': 3.131, 'subsample': 0.743, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 858}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:31:21,753 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:31:22] Task 1 got rank 1
+[10:31:22] Task 2 got rank 2
+[10:31:22] Task 3 got rank 3
+[10:31:22] Task 0 got rank 0
+2026-12-07 10:31:42,805 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:31:43,423 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:43,704 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:44,031 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:44,414 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:44,810 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:45,451 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:46,101 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:46,742 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:31:47,356 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.569, 'device': 'cpu', 'gamma': 0.247, 'learning_rate': 0.1137, 'max_depth': 5, 'min_child_weight': 4, 'reg_alpha': 2.267, 'reg_lambda': 4.375, 'subsample': 0.999, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 608}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:31:48,019 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:31:49] Task 2 got rank 2
+[10:31:49] Task 0 got rank 0
+[10:31:49] Task 1 got rank 1
+[10:31:49] Task 3 got rank 3
+2026-12-07 10:32:00,105 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:32:00,582 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:00,912 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:01,206 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:01,535 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:01,870 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:03,043 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:03,500 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:04,055 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:04,530 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.532, 'device': 'cpu', 'gamma': 0.191, 'learning_rate': 0.0151, 'max_depth': 9, 'min_child_weight': 11, 'reg_alpha': 2.988, 'reg_lambda': 2.881, 'subsample': 0.798, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 363}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:32:05,255 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:32:06] Task 0 got rank 0
+[10:32:06] Task 1 got rank 1
+[10:32:06] Task 2 got rank 2[10:32:06] Task 3 got rank 3
+
+2026-12-07 10:32:19,048 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:32:19,603 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:19,889 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:20,151 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:20,484 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:20,858 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:21,332 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:21,802 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:22,313 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:22,794 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.841, 'device': 'cpu', 'gamma': 0.268, 'learning_rate': 0.1387, 'max_depth': 3, 'min_child_weight': 11, 'reg_alpha': 0.8, 'reg_lambda': 3.384, 'subsample': 0.902, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 1081}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:32:23,457 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:32:24] Task 1 got rank 1
+[10:32:24] Task 2 got rank 2
+[10:32:24] Task 0 got rank 0
+[10:32:24] Task 3 got rank 3
+2026-12-07 10:32:37,026 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:32:37,517 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:37,778 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:38,066 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:38,494 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:38,839 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:39,240 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:39,658 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:40,155 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:32:40,615 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.861, 'device': 'cpu', 'gamma': 0.36, 'learning_rate': 0.0135, 'max_depth': 4, 'min_child_weight': 8, 'reg_alpha': 2.916, 'reg_lambda': 3.929, 'subsample': 0.651, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 645}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:32:41,172 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:32:42] Task 1 got rank 1
+[10:32:42] Task 0 got rank 0
+[10:32:42] Task 3 got rank 3
+[10:32:42] Task 2 got rank 2
+2026-12-07 10:32:51,698 INFO XGBoost-PySpark: _fit Finished xgboost training!
+26/12/07 03:32:51 WARN DAGScheduler: Broadcasting large task binary with size 1015.0 KiB
+2026-12-07 10:32:52,102 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:52 WARN DAGScheduler: Broadcasting large task binary with size 1015.0 KiB
+2026-12-07 10:32:52,339 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:52 WARN DAGScheduler: Broadcasting large task binary with size 1015.0 KiB
+2026-12-07 10:32:52,590 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:52 WARN DAGScheduler: Broadcasting large task binary with size 1015.2 KiB
+2026-12-07 10:32:52,868 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:53 WARN DAGScheduler: Broadcasting large task binary with size 1015.0 KiB
+2026-12-07 10:32:53,203 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:53 WARN DAGScheduler: Broadcasting large task binary with size 1015.0 KiB
+2026-12-07 10:32:53,570 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:53 WARN DAGScheduler: Broadcasting large task binary with size 1015.0 KiB
+2026-12-07 10:32:53,946 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+26/12/07 03:32:54 WARN DAGScheduler: Broadcasting large task binary with size 1015.2 KiB
+2026-12-07 10:32:54,417 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+[trial 1/15] {'n_estimators': 225, 'max_depth': 8, 'learning_rate': 0.0565, 'min_child_weight': 5, 'subsample': 0.736, 'colsample_bytree': 0.57, 'gamma': 0.051, 'reg_alpha': 2.222, 'reg_lambda': 2.954}
+  val MAE 275,659 | RMSE 573,102 | 22.37s
+[trial 2/15] {'n_estimators': 232, 'max_depth': 3, 'learning_rate': 0.0495, 'min_child_weight': 2, 'subsample': 0.727, 'colsample_bytree': 0.753, 'gamma': 0.013, 'reg_alpha': 0.597, 'reg_lambda': 3.424}
+  val MAE 290,064 | RMSE 605,258 | 5.68s
+[trial 3/15] {'n_estimators': 425, 'max_depth': 6, 'learning_rate': 0.0437, 'min_child_weight': 10, 'subsample': 0.747, 'colsample_bytree': 0.935, 'gamma': 0.379, 'reg_alpha': 0.479, 'reg_lambda': 2.402}
+  val MAE 284,311 | RMSE 594,460 | 12.09s
+[trial 4/15] {'n_estimators': 420, 'max_depth': 9, 'learning_rate': 0.0212, 'min_child_weight': 6, 'subsample': 0.686, 'colsample_bytree': 0.69, 'gamma': 0.179, 'reg_alpha': 1.032, 'reg_lambda': 1.69}
+  val MAE 274,492 | RMSE 571,301 | 17.01s
+[trial 5/15] {'n_estimators': 670, 'max_depth': 7, 'learning_rate': 0.0112, 'min_child_weight': 2, 'subsample': 0.991, 'colsample_bytree': 0.689, 'gamma': 0.276, 'reg_alpha': 2.488, 'reg_lambda': 3.283}
+  val MAE 274,451 | RMSE 563,123 | 21.84s
+[trial 6/15] {'n_estimators': 791, 'max_depth': 4, 'learning_rate': 0.1031, 'min_child_weight': 12, 'subsample': 0.674, 'colsample_bytree': 0.831, 'gamma': 0.387, 'reg_alpha': 2.956, 'reg_lambda': 4.349}
+  val MAE 286,141 | RMSE 607,473 | 14.03s
+[trial 7/15] {'n_estimators': 589, 'max_depth': 5, 'learning_rate': 0.1045, 'min_child_weight': 8, 'subsample': 0.872, 'colsample_bytree': 0.682, 'gamma': 0.185, 'reg_alpha': 0.629, 'reg_lambda': 1.701}
+  val MAE 284,877 | RMSE 594,777 | 12.47s
+[trial 8/15] {'n_estimators': 863, 'max_depth': 3, 'learning_rate': 0.1264, 'min_child_weight': 10, 'subsample': 0.872, 'colsample_bytree': 0.767, 'gamma': 0.122, 'reg_alpha': 1.387, 'reg_lambda': 1.715}
+  val MAE 291,475 | RMSE 619,162 | 12.28s
+[trial 9/15] {'n_estimators': 904, 'max_depth': 7, 'learning_rate': 0.1226, 'min_child_weight': 4, 'subsample': 0.89, 'colsample_bytree': 0.921, 'gamma': 0.388, 'reg_alpha': 0.687, 'reg_lambda': 0.644}
+  val MAE 298,579 | RMSE 618,248 | 29.18s
+[trial 10/15] {'n_estimators': 474, 'max_depth': 3, 'learning_rate': 0.0235, 'min_child_weight': 4, 'subsample': 0.97, 'colsample_bytree': 0.784, 'gamma': 0.359, 'reg_alpha': 0.638, 'reg_lambda': 2.747}
+  val MAE 289,389 | RMSE 604,538 | 7.97s
+[trial 11/15] {'n_estimators': 858, 'max_depth': 6, 'learning_rate': 0.1098, 'min_child_weight': 3, 'subsample': 0.743, 'colsample_bytree': 0.623, 'gamma': 0.281, 'reg_alpha': 0.788, 'reg_lambda': 3.131}
+  val MAE 288,029 | RMSE 585,275 | 22.05s
+[trial 12/15] {'n_estimators': 608, 'max_depth': 5, 'learning_rate': 0.1137, 'min_child_weight': 4, 'subsample': 0.999, 'colsample_bytree': 0.569, 'gamma': 0.247, 'reg_alpha': 2.267, 'reg_lambda': 4.375}
+  val MAE 280,862 | RMSE 568,199 | 12.93s
+[trial 13/15] {'n_estimators': 363, 'max_depth': 9, 'learning_rate': 0.0151, 'min_child_weight': 11, 'subsample': 0.798, 'colsample_bytree': 0.532, 'gamma': 0.191, 'reg_alpha': 2.988, 'reg_lambda': 2.881}
+  val MAE 271,324 | RMSE 565,660 | 14.79s
+[trial 14/15] {'n_estimators': 1081, 'max_depth': 3, 'learning_rate': 0.1387, 'min_child_weight': 11, 'subsample': 0.902, 'colsample_bytree': 0.841, 'gamma': 0.268, 'reg_alpha': 0.8, 'reg_lambda': 3.384}
+  val MAE 287,535 | RMSE 602,251 | 14.41s
+[trial 15/15] {'n_estimators': 645, 'max_depth': 4, 'learning_rate': 0.0135, 'min_child_weight': 8, 'subsample': 0.651, 'colsample_bytree': 0.861, 'gamma': 0.36, 'reg_alpha': 2.916, 'reg_lambda': 3.929}
+  val MAE 288,013 | RMSE 613,560 | 11.26s
+best trial 13: val MAE 271,324
+written: /mnt/d/nyc-property-xgboost/data/output/experiment_results/random_search_trials.csv
+26/12/07 03:32:55 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-acc5c9b8-aceb-4c43-87e8-69b92326e4b2. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-acc5c9b8-aceb-4c43-87e8-69b92326e4b2
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:174)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)

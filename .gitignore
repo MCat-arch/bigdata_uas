@@ -1,0 +1,28 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Data (dataset besar tidak di-commit)
+data/input/*.csv
+data/input/*.parquet
+data/interim/
+data/output/
+
+# Model binaries
+models/
+
+# Logs sementara
+*.log
+!results/logs/*.log
+
+# OS
+Thumbs.db
+.DS_Store

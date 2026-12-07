@@ -1,0 +1,103 @@
+{
+  "generated_utc": "2026-12-07T05:35:11+00:00",
+  "threshold": 2000000.0,
+  "params_regressor": {
+    "n_estimators": 363,
+    "max_depth": 9,
+    "learning_rate": 0.0151,
+    "min_child_weight": 11,
+    "subsample": 0.798,
+    "colsample_bytree": 0.532,
+    "gamma": 0.191,
+    "reg_alpha": 2.988,
+    "reg_lambda": 2.881
+  },
+  "params_classifier": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.03,
+    "min_child_weight": 1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.7,
+    "gamma": 0.0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 2.0
+  },
+  "n_train_core": 13248,
+  "n_validation": 2308,
+  "fit_seconds": {
+    "classifier": 11.37,
+    "low_regressor": 19.66,
+    "high_regressor": 14.73,
+    "baseline": 27.94
+  },
+  "baseline": {
+    "metrics": {
+      "mae": 271324.09523938474,
+      "rmse": 565660.185772579,
+      "r2": 0.7720871859177048,
+      "mape": 0.4311730881046113,
+      "median_ae": 136986.1875
+    },
+    "by_band": {
+      "1_<500k": {
+        "n": 204,
+        "mae": 447312.05300245096,
+        "median_ae": 353110.9375
+      },
+      "2_500k-2M": {
+        "n": 1945,
+        "mae": 176643.48364395887,
+        "median_ae": 112422.75
+      },
+      "3_2M-5M": {
+        "n": 121,
+        "mae": 850051.1399793389,
+        "median_ae": 695091.625
+      },
+      "4_>=5M": {
+        "n": 38,
+        "mae": 2329910.2467105263,
+        "median_ae": 1733982.0
+      }
+    }
+  },
+  "two_stage": {
+    "metrics": {
+      "mae": 268442.91583492665,
+      "rmse": 566850.703696511,
+      "r2": 0.7711268219775207,
+      "mape": 0.44024154761613865,
+      "median_ae": 133556.86348476727
+    },
+    "classification": {
+      "auc": 0.974826670880999,
+      "accuracy": 0.9649046793760832
+    },
+    "by_band": {
+      "1_<500k": {
+        "n": 204,
+        "mae": 445729.7997164618,
+        "median_ae": 338820.4204370872
+      },
+      "2_500k-2M": {
+        "n": 1945,
+        "mae": 171122.7116007406,
+        "median_ae": 107136.22800745815
+      },
+      "3_2M-5M": {
+        "n": 121,
+        "mae": 829602.1505823177,
+        "median_ae": 747844.2695022747
+      },
+      "4_>=5M": {
+        "n": 38,
+        "mae": 2511100.9558145115,
+        "median_ae": 1980539.1063620374
+      }
+    },
+    "n_actual_high": 159,
+    "n_train_low": 12211,
+    "n_train_high": 1037
+  }
+}

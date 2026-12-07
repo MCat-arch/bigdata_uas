@@ -1,0 +1,12 @@
+== SparkSession ==
+spark_version: 3.5.3
+master: local[*]
+app_name: NYCPropertySmokeTest
+default_parallelism: 4
+spark.sql.shuffle.partitions: 8
+spark.driver.memory: 5g
+synthetic rows: 200
+SparkXGBRegressor imported OK
+mini-fit OK in 9.9s
+predicted rows: 200
+TOTAL smoke test runtime: 29.4s
