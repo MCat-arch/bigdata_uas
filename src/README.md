@@ -57,14 +57,14 @@ untuk setiap modul.
 | `preprocessing.py` | Pipeline `Imputer(median)` + `StringIndexer` + `OneHotEncoder` + `VectorAssembler`; juga membagi train menjadi train-core/validation |
 
 `core/config.py` menghitung root proyek dari `Path(__file__).resolve().parents[2]`,
-yaitu folder `Kelompok Big Data/`. Semua path lain diturunkan dari situ, jadi
+yaitu folder root proyek. Semua path lain diturunkan dari situ, jadi
 skrip tidak bergantung pada direktori kerja saat dijalankan.
 
 ---
 
 ## 3. Urutan eksekusi end-to-end
 
-Semua perintah dijalankan dari root `Kelompok Big Data/` dengan container
+Semua perintah dijalankan dari root proyek dengan container
 Docker yang sudah aktif (`docker compose up -d`).
 
 ### 3.1 Jalur pemodelan XGBoost
