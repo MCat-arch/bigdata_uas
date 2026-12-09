@@ -10,18 +10,17 @@ metastore_db/
 derby.log
 *.crc
 
-# Data (dataset besar tidak di-commit)
-data/input/*.csv
-data/input/*.parquet
-data/interim/
-data/output/
-
-# Model binaries
+# Data, model, dan hasil (lokal, tidak di-commit)
+data/
 models/
+results/
+screenshots/
 
-# Logs sementara
-*.log
-!results/logs/*.log
+# Dokumen dan arsip
+*.docx
+*.pdf
+*.pptx
+~$*
 
 # OS
 Thumbs.db

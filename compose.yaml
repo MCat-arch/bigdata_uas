@@ -1,0 +1,26 @@
+services:
+  bigdata:
+    build:
+      context: .
+    container_name: nyc-property-bigdata
+    init: true
+    restart: unless-stopped
+    working_dir: /workspace
+    mem_limit: 6g
+    cpus: 4.0
+    volumes:
+      - .:/workspace
+      - hdfs_data:/var/hadoop
+    ports:
+      - "127.0.0.1:9864:9864"
+      - "127.0.0.1:9868:9868"
+      - "127.0.0.1:9870:9870"
+    healthcheck:
+      test: ["CMD-SHELL", "hdfs dfsadmin -safemode get 2>/dev/null | grep -q 'Safe mode is OFF'"]
+      interval: 15s
+      timeout: 10s
+      retries: 12
+      start_period: 90s
+
+volumes:
+  hdfs_data:

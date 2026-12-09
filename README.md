@@ -1,135 +1,117 @@
-# NYC Property Valuation dengan Apache Spark & XGBoost
+# NYC Property Valuation — Apache Spark, HDFS, dan XGBoost
 
-Estimasi `sale_price` properti NYC memakai `xgboost.spark.SparkXGBRegressor`
-pada Spark DataFrame, dengan protokol tuning yang tidak menyentuh test set.
+Repositori kode untuk estimasi `sale_price` properti residensial New York City
+tahun 2025. Pipeline ETL berjalan di atas HDFS dan Apache Spark, sedangkan
+pemodelan memakai `xgboost.spark.SparkXGBRegressor` dalam Spark ML Pipeline.
 
-## Hasil singkat (test, 1x evaluasi)
+## Struktur proyek
 
-Dua model disimpan: baseline satu tahap dan model dua tahap (classifier
->= 2 juta USD + regressor per segmen).
-
-| metrik | baseline | dua tahap |
-| --- | --- | --- |
-| MAE | 294.691 USD | **286.455 USD** |
-| RMSE | 984.221 USD | **917.717 USD** |
-| R² | 0,5774 | **0,6326** |
-| MAPE | 37,8% | **37,2%** |
-| median AE | 133.237 USD | **130.801 USD** |
-
-Dua tahap menurunkan MAE 8.235 USD (2,79%) dan menaikkan R² 0,055. Klasifikasi
-tahap 1 mencapai AUC 0,9662 dan akurasi 0,9551 pada test. Perbaikan kecil ini
-konsisten dengan validation (MAE 271.324 -> 268.443) dan tidak mengubah
-keterbatasan utama: fitur yang tersedia tidak membedakan kualitas/luxury.
-
-- Baseline: `models/final_xgboost_spark` + `models/final_preprocessing_pipeline`.
-- Dua tahap: `models/two_stage/{preprocessor,classifier,regressor_low,regressor_high}`.
-- Parameter regressor (dipakai kedua model): `n_estimators=363`, `max_depth=9`,
-  `learning_rate=0,0151`, `min_child_weight=11`, `subsample=0,798`,
-  `colsample_bytree=0,532`, `gamma=0,191`, `reg_alpha=2,988`,
-  `reg_lambda=2,881`.
-
-## Struktur
-
-```
-data/input/        dataset asli (tidak diubah)
-data/interim/      data tervalidasi dan prepared (parquet)
-data/output/       prediksi, metrik, hasil eksperimen
-models/            model final + pipeline + model eksperimen
-notebooks/         notebook per tahap (viewer hasil)
-src/               seluruh kode pipeline
-scripts/           setup environment
-docs/              data contract, protokol, literatur, indeks screenshot
-results/figures/   grafik PNG
-results/logs/      log eksekusi + progress
-results/reports/   laporan JSON/MD
-screenshots/       bukti terminal aktual (S01–S18)
+```text
+data/
+  raw/                    # CSV mentah resmi, tidak diubah (tidak di-commit)
+    property_sales_2025_raw.csv
+    pluto_26v2_raw.csv
+  clean/                  # ETL referensi untuk pembanding paritas
+  input/                  # nyc_housing_model_ready.csv (input pemodelan)
+  interim/                # validated + prepared Parquet
+  processed/              # sales_clean, pluto_clean, sales_pluto_merged,
+                          # model_ready_candidate
+  output/                 # prediksi, metrik, hasil eksperimen
+models/                   # artefak Spark ML (tidak di-commit)
+results/                  # laporan, grafik, log (tidak di-commit)
+scripts/                  # setup HDFS/Docker, validasi, EDA, resume pipeline
+src/
+  core/                   # config, SparkSession, preprocessing bersama
+  preparation/            # validasi input
+  modeling/               # XGBoost baseline + dua tahap
+  evaluation/             # evaluasi dan perbandingan model
+  experiments/            # ablasi ZIP, ukuran data, enrichment
+  diagnostics/            # smoke test dan environment report
+  bigdata/                # ETL HDFS + Spark + baseline MLlib
+  notebooks/              # notebook pendamping (viewer hasil)
+Dockerfile
+compose.yaml
+requirements.txt
 ```
 
-## Prasyarat
+`data/`, `models/`, `results/`, serta berkas draf artikel tidak disimpan di Git
+karena ukuran dan sifatnya. Struktur lokal tetap mengikuti pembagian di atas.
 
-- Windows 10/11 dengan WSL2, atau Linux native.
-- Ubuntu 24.04 di WSL, Python 3.12, OpenJDK 17.
-- RAM minimal 8 GB, disk kosong ~2 GB untuk paket.
+## Lapisan HDFS
 
-Environment yang dipakai: PySpark 3.5.3, XGBoost 2.1.4, pandas 3.1.2,
-numpy 2.5.5, pyarrow 26.0.1, scikit-learn 1.9.1, matplotlib 3.11.2.
+HDFS dijalankan sebagai layanan pseudo-distributed pada satu container Docker
+Compose. Lapisan yang dibuat oleh `scripts/docker-entrypoint.sh`:
 
-## Setup
+```text
+/nyc-property/raw/property_sales/sales_2025.csv
+/nyc-property/raw/pluto/pluto_26v2.csv
+/nyc-property/staging/                # Parquet awal, seluruh kolom string
+/nyc-property/processed/
+  sales_clean/
+  pluto_clean/
+  sales_pluto_merged/
+  model_ready_candidate/
+/nyc-property/analytics/eda/
+```
+
+Path mentah dan aturan ETL didefinisikan di `src/bigdata/config.py`.
+
+## Menjalankan
 
 ```bash
-wsl --install -d Ubuntu-24.04          # Windows, sekali saja
-wsl -d Ubuntu-24.04 -u root -- bash scripts/setup_env.sh
+docker compose up -d --build
+docker exec nyc-property-bigdata hdfs dfs -ls -h /nyc-property/raw
 ```
 
-`scripts/setup_env.sh` memasang JDK 17, membuat venv di `/root/venv-nyc`, dan
-memasang paket. Versi yang terpasang ada di `requirements.txt` dan
-`results/reports/environment_report.txt`.
-
-## Dataset
-
-Letakkan file di `data/input/nyc_housing_model_ready.csv` (sudah tersedia).
-SHA256: `F50D7273408FE874011988C69B68251A872737BA2DFACD714EF63BCA3C80B2CB`.
-Dataset tidak diubah; semua turunan ada di `data/interim/` dan `data/output/`.
-
-## Eksekusi
+Jalur pemodelan (dari root proyek):
 
 ```bash
-P=/root/venv-nyc/bin/python
-cd /mnt/d/nyc-property-xgboost
-$P src/smoke_test.py
-$P src/validate_input.py
-$P src/preprocessing.py
-$P src/train_xgboost.py --mode candidate-screening
-$P src/train_xgboost.py --mode tune
-$P src/train_xgboost.py --mode final
-$P src/two_stage.py --mode validation
-$P src/two_stage.py --mode final
-$P src/two_stage.py --mode reload-check
-$P src/compare_models.py
-$P src/run_enrichment_experiment.py
-$P src/enrichment_deepdive.py
-$P src/run_zip_experiment.py
-$P src/run_size_experiment.py
-$P src/evaluate.py --mode reports
+python src/diagnostics/smoke_test.py
+python src/preparation/validate_input.py
+python src/core/preprocessing.py
+python src/modeling/train_xgboost.py --mode candidate-screening
+python src/modeling/train_xgboost.py --mode tune
+python src/modeling/train_xgboost.py --mode final
+python src/evaluation/evaluate.py --mode reports
+python src/modeling/two_stage.py --mode validation
+python src/modeling/two_stage.py --mode final
+python src/modeling/two_stage.py --mode reload-check
+python src/evaluation/compare_models.py
 ```
 
-Semua skrip memakai path relatif terhadap root proyek dan membuat direktori
-output sendiri.
+Eksperimen:
 
-## Output utama
+```bash
+python src/experiments/run_zip_experiment.py
+python src/experiments/run_size_experiment.py
+python src/experiments/run_enrichment_experiment.py
+python src/experiments/enrichment_deepdive.py
+```
 
-| output | path |
-| --- | --- |
-| Validasi input | `results/reports/input_validation.{json,md}` |
-| Laporan preprocessing | `results/reports/preprocessing_report.{json,md}` |
-| Screening kandidat | `data/output/experiment_results/candidate_screening.csv` |
-| Trial random search | `data/output/experiment_results/random_search_trials.csv` |
-| Parameter final | `results/reports/final_params.json` |
-| Metrik test | `data/output/metrics/final_test_metrics.json` |
-| Prediksi test | `data/output/predictions/test_predictions.parquet` |
-| Prediksi dua tahap | `data/output/predictions/two_stage_test_predictions.parquet` |
-| Metrik dua tahap | `data/output/metrics/two_stage_test_metrics.json` |
-| Banding model | `data/output/metrics/model_comparison.json`, `results/reports/model_comparison.md` |
-| Uji enrichment | `results/reports/enrichment_review.md`, `enrichment_experiment.md`, `enrichment_deepdive.md` |
-| Laporan dua tahap | `results/reports/two_stage_validation.md`, `two_stage_evaluation.md` |
-| ZIP comparison | `data/output/experiment_results/zip_index_comparison.csv` |
-| Size/runtime | `data/output/experiment_results/dataset_size_runtime*.csv` |
-| Grafik | `results/figures/*.png` |
-| Laporan teknis | `results/reports/technical_report.md` |
-| Progres | `results/logs/implementation_progress.md` |
+Jalur Big Data dijalankan sebagai modul:
 
-## Keterbatasan
+```bash
+cd src
+PYTHONPATH=$PWD python -m bigdata.run_pipeline
+PYTHONPATH=$PWD python -m bigdata.train_mllib
+```
 
-- `zip_price_index_oof` tidak dapat direkonstruksi (tidak ada ZIP/tanggal
-  mentah); audit hanya berbasis dokumentasi dan statistik.
-- Manhattan hanya 237 baris, error test jauh lebih tinggi dari borough lain.
-- Test memuat transaksi 46 juta USD yang mendominasi RMSE/R².
-- Dua tahap hanya menurunkan MAE 2,79%; segmen < 500k dan >= 5 juta tetap
-  sulit tanpa fitur eksternal (building class, year built, ZIP/koordinat).
-- Spark local mode 4 core; bukan bukti skalabilitas cluster.
+Validasi dan EDA memakai skrip di root:
 
-## Reproduksi
+```bash
+python scripts/run_bigdata_validation.py
+python scripts/run_bigdata_eda.py
+```
 
-Seed 42 untuk split, sampling, dan XGBoost; parameter dan konfigurasi Spark
-tersimpan di `results/reports/` dan `results/logs/spark_config_*.json`.
-Protokol lengkap: `docs/experiment_protocol.md`.
+## Dokumentasi
+
+- [`src/README.md`](src/README.md) — arsitektur kode, urutan eksekusi, konvensi import
+- [`data/README.md`](data/README.md) — asal data, alur transformasi, kamus kolom
+
+## Catatan
+
+- HDFS memakai `dfs.replication=1` dan Spark berjalan pada `local[*]`; ini bukan
+  bukti skalabilitas cluster multi-node.
+- Test set dievaluasi sekali setelah hyperparameter dibekukan.
+- Notebook di `src/notebooks/` hanya menampilkan hasil; perhitungan berat tetap
+  dijalankan oleh skrip agar reproducible.
