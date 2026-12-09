@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1796754052724,"sparkVersion":"3.5.3","uid":"OneHotEncoder_939119675178","paramMap":{"inputCols":["borough_name_index"],"outputCols":["borough_name_ohe"],"dropLast":false},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_939119675178__output"}}

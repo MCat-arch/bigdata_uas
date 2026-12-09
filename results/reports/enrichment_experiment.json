@@ -1,0 +1,239 @@
+{
+  "generated_utc": "2026-12-07T06:07:20+00:00",
+  "split": "train holdup 85/15, seed 42 (bukan split Spark; identik untuk semua varian)",
+  "n_train": 13222,
+  "n_validation": 2334,
+  "params": {
+    "n_estimators": 363,
+    "max_depth": 9,
+    "learning_rate": 0.0151,
+    "min_child_weight": 11,
+    "subsample": 0.798,
+    "colsample_bytree": 0.532,
+    "gamma": 0.191,
+    "reg_alpha": 2.988,
+    "reg_lambda": 2.881
+  },
+  "rare_min_count": 30,
+  "baseline_mae": 290544.3125,
+  "results": [
+    {
+      "variant": "base",
+      "extra_numeric": [],
+      "extra_categorical": [],
+      "n_features": 13,
+      "fit_seconds": 1.66,
+      "val_mae": 290544.3125,
+      "val_rmse": 795112.5920572507,
+      "val_r2": 0.5819477438926697,
+      "val_mape": 0.5838831778440682,
+      "val_median_ae": 143482.03125,
+      "train_mae": 238694.03125,
+      "gap_mae": -51850.28125,
+      "delta_mae": 0.0,
+      "delta_pct": 0.0,
+      "delta_median": 0.0
+    },
+    {
+      "variant": "bldg_class_at_sale",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "building_class_at_time_of"
+      ],
+      "n_features": 30,
+      "fit_seconds": 1.84,
+      "val_mae": 289055.46875,
+      "val_rmse": 790283.1123287401,
+      "val_r2": 0.5870107412338257,
+      "val_mape": 0.5779733011898175,
+      "val_median_ae": 142650.65625,
+      "train_mae": 235909.046875,
+      "gap_mae": -53146.421875,
+      "delta_mae": 1488.84375,
+      "delta_pct": 0.5124325915001348,
+      "delta_median": 831.375
+    },
+    {
+      "variant": "zoning",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "zonedist1"
+      ],
+      "n_features": 41,
+      "fit_seconds": 1.93,
+      "val_mae": 289853.90625,
+      "val_rmse": 786241.7269822303,
+      "val_r2": 0.591223955154419,
+      "val_mape": 0.5810500584667793,
+      "val_median_ae": 146117.5,
+      "train_mae": 239225.21875,
+      "gap_mae": -50628.6875,
+      "delta_mae": 690.40625,
+      "delta_pct": 0.23762511269257766,
+      "delta_median": -2635.46875
+    },
+    {
+      "variant": "bldg_class+zoning",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "building_class_at_time_of",
+        "zonedist1"
+      ],
+      "n_features": 58,
+      "fit_seconds": 2.36,
+      "val_mae": 287563.6875,
+      "val_rmse": 783256.8821019066,
+      "val_r2": 0.5943217277526855,
+      "val_mape": 0.5832555412602503,
+      "val_median_ae": 145074.71875,
+      "train_mae": 235953.375,
+      "gap_mae": -51610.3125,
+      "delta_mae": 2980.625,
+      "delta_pct": 1.0258762163860977,
+      "delta_median": -1592.6875
+    },
+    {
+      "variant": "nta",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "nta"
+      ],
+      "n_features": 142,
+      "fit_seconds": 3.26,
+      "val_mae": 288286.09375,
+      "val_rmse": 777975.3234132816,
+      "val_r2": 0.5997743606567383,
+      "val_mape": 0.5815431424642457,
+      "val_median_ae": 148023.28125,
+      "train_mae": 240328.9375,
+      "gap_mae": -47957.15625,
+      "delta_mae": 2258.21875,
+      "delta_pct": 0.7772372931925832,
+      "delta_median": -4541.25
+    },
+    {
+      "variant": "community_board",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "community_board"
+      ],
+      "n_features": 64,
+      "fit_seconds": 2.3,
+      "val_mae": 287365.65625,
+      "val_rmse": 781011.5280685683,
+      "val_r2": 0.5966443419456482,
+      "val_mape": 0.5758344178056953,
+      "val_median_ae": 144109.53125,
+      "train_mae": 238521.390625,
+      "gap_mae": -48844.265625,
+      "delta_mae": 3178.65625,
+      "delta_pct": 1.0940349245349623,
+      "delta_median": -627.5
+    },
+    {
+      "variant": "council_district",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "council_district"
+      ],
+      "n_features": 58,
+      "fit_seconds": 2.35,
+      "val_mae": 288532.125,
+      "val_rmse": 789247.792409963,
+      "val_r2": 0.5880922079086304,
+      "val_mape": 0.5790230857275943,
+      "val_median_ae": 141510.3125,
+      "train_mae": 237778.65625,
+      "gap_mae": -50753.46875,
+      "delta_mae": 2012.1875,
+      "delta_pct": 0.6925578692923132,
+      "delta_median": 1971.71875
+    },
+    {
+      "variant": "location_all",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "nta",
+        "community_board",
+        "council_district"
+      ],
+      "n_features": 238,
+      "fit_seconds": 6.42,
+      "val_mae": 285812.46875,
+      "val_rmse": 769022.2956039701,
+      "val_r2": 0.6089329719543457,
+      "val_mape": 0.571837179946938,
+      "val_median_ae": 144783.5,
+      "train_mae": 239818.140625,
+      "gap_mae": -45994.328125,
+      "delta_mae": 4731.84375,
+      "delta_pct": 1.6286134494544615,
+      "delta_median": -1301.46875
+    },
+    {
+      "variant": "bldg_class+zoning+nta",
+      "extra_numeric": [],
+      "extra_categorical": [
+        "building_class_at_time_of",
+        "zonedist1",
+        "nta"
+      ],
+      "n_features": 187,
+      "fit_seconds": 4.24,
+      "val_mae": 284049.34375,
+      "val_rmse": 767000.1384719562,
+      "val_r2": 0.6109869480133057,
+      "val_mape": 0.5784777472975481,
+      "val_median_ae": 146236.75,
+      "train_mae": 238307.8125,
+      "gap_mae": -45741.53125,
+      "delta_mae": 6494.96875,
+      "delta_pct": 2.2354485944377247,
+      "delta_median": -2754.71875
+    },
+    {
+      "variant": "physical_pluto",
+      "extra_numeric": [
+        "bldgfront",
+        "bldgdepth",
+        "lotfront",
+        "lotdepth",
+        "numbldgs"
+      ],
+      "extra_categorical": [],
+      "n_features": 18,
+      "fit_seconds": 2.27,
+      "val_mae": 291325.1875,
+      "val_rmse": 799919.9601560147,
+      "val_r2": 0.576877236366272,
+      "val_mape": 0.5858027300184807,
+      "val_median_ae": 143529.625,
+      "train_mae": 229733.921875,
+      "gap_mae": -61591.265625,
+      "delta_mae": -780.875,
+      "delta_pct": -0.2687627898412226,
+      "delta_median": -47.59375
+    },
+    {
+      "variant": "units_2026_snapshot_leaky",
+      "extra_numeric": [
+        "residential_units",
+        "total_units"
+      ],
+      "extra_categorical": [],
+      "n_features": 15,
+      "fit_seconds": 2.31,
+      "val_mae": 286091.1875,
+      "val_rmse": 794713.8918227112,
+      "val_r2": 0.5823668837547302,
+      "val_mape": 0.5925707445526528,
+      "val_median_ae": 140506.875,
+      "train_mae": 232089.1875,
+      "gap_mae": -54002.0,
+      "delta_mae": 4453.125,
+      "delta_pct": 1.5326835902182736,
+      "delta_median": 2975.15625
+    }
+  ],
+  "best": "bldg_class+zoning+nta"
+}

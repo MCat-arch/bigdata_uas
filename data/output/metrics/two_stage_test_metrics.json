@@ -1,0 +1,156 @@
+{
+  "generated_utc": "2026-12-07T05:39:53+00:00",
+  "threshold": 2000000.0,
+  "params_regressor": {
+    "n_estimators": 363,
+    "max_depth": 9,
+    "learning_rate": 0.0151,
+    "min_child_weight": 11,
+    "subsample": 0.798,
+    "colsample_bytree": 0.532,
+    "gamma": 0.191,
+    "reg_alpha": 2.988,
+    "reg_lambda": 2.881
+  },
+  "params_classifier": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.03,
+    "min_child_weight": 1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.7,
+    "gamma": 0.0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 2.0
+  },
+  "train_rows": 15556,
+  "test_rows": 3873,
+  "n_train_low": 14360,
+  "n_train_high": 1196,
+  "preprocessing_seconds": 9.61,
+  "fit_seconds": {
+    "classifier": 23.07,
+    "low_regressor": 18.86,
+    "high_regressor": 12.56
+  },
+  "test_metrics": {
+    "mae": 286455.4781110957,
+    "rmse": 917716.7673485684,
+    "r2": 0.6325555085816541,
+    "mape": 0.3715950660198896,
+    "median_ae": 130800.5971422689
+  },
+  "train_metrics": {
+    "mae": 216598.10314215865,
+    "rmse": 497287.21633596474,
+    "r2": 0.8233835043869537,
+    "mape": 0.4014105748559541,
+    "median_ae": 111379.09303592006
+  },
+  "classification": {
+    "auc": 0.9662249817224406,
+    "accuracy": 0.9550735863671572
+  },
+  "by_band": {
+    "1_<500k": {
+      "n": 321,
+      "mae": 396148.40574540745,
+      "median_ae": 312776.65869577497
+    },
+    "2_500k-2M": {
+      "n": 3246,
+      "mae": 166764.86622632435,
+      "median_ae": 108091.12451175367
+    },
+    "3_2M-5M": {
+      "n": 251,
+      "mae": 845635.1594344771,
+      "median_ae": 650594.3462684015
+    },
+    "4_>=5M": {
+      "n": 55,
+      "mae": 4158277.230750806,
+      "median_ae": 2762652.1326797605
+    }
+  },
+  "train_by_band": {
+    "1_<500k": {
+      "n": 1405,
+      "mae": 367187.2316555602,
+      "median_ae": 286993.45165141055
+    },
+    "2_500k-2M": {
+      "n": 12955,
+      "mae": 139588.2666518675,
+      "median_ae": 92833.8409702346
+    },
+    "3_2M-5M": {
+      "n": 982,
+      "mae": 586395.6923367899,
+      "median_ae": 470627.2201474644
+    },
+    "4_>=5M": {
+      "n": 214,
+      "mae": 2192969.4750171406,
+      "median_ae": 1536379.5199445337
+    }
+  },
+  "per_borough": {
+    "Brooklyn": {
+      "n": 1120,
+      "mae": 427790.24098864483,
+      "rmse": 851052.5441011433
+    },
+    "Staten Island": {
+      "n": 683,
+      "mae": 128675.95342543845,
+      "rmse": 205147.58959919898
+    },
+    "Manhattan": {
+      "n": 46,
+      "mae": 3533278.4245357015,
+      "rmse": 6898867.47378692
+    },
+    "Queens": {
+      "n": 1614,
+      "mae": 192930.88455839484,
+      "rmse": 358532.2773943476
+    },
+    "Bronx": {
+      "n": 410,
+      "mae": 167097.7205403042,
+      "rmse": 247392.46348198704
+    }
+  },
+  "model_dir": "/mnt/d/nyc-property-xgboost/models/two_stage",
+  "reload_check": {
+    "rows": 5,
+    "predictions": [
+      {
+        "actual": 999999.0,
+        "prediction": 1095883.5927343501,
+        "p_high": 0.009489333257079124
+      },
+      {
+        "actual": 905000.0,
+        "prediction": 821862.9446524391,
+        "p_high": 0.001186779118143022
+      },
+      {
+        "actual": 955000.0,
+        "prediction": 791725.7805826142,
+        "p_high": 0.00035536743234843016
+      },
+      {
+        "actual": 1280000.0,
+        "prediction": 939019.0824762945,
+        "p_high": 0.00593210943043232
+      },
+      {
+        "actual": 900000.0,
+        "prediction": 952623.2003452044,
+        "p_high": 0.0011172422673553228
+      }
+    ]
+  }
+}

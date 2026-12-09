@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1796621972375,"sparkVersion":"3.5.3","uid":"StringIndexer_7b8896082fab","paramMap":{"inputCols":["borough_name"],"outputCols":["borough_name_index"],"handleInvalid":"keep"},"defaultParamMap":{"outputCol":"StringIndexer_7b8896082fab__output","stringOrderType":"frequencyDesc","handleInvalid":"error"}}

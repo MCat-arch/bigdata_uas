@@ -1,0 +1,83 @@
+{
+  "n_test": 3873,
+  "baseline": {
+    "mae": 294690.59797798865,
+    "rmse": 984221.4187508451,
+    "r2": 0.5773702823723083,
+    "mape": 0.3778238566801246,
+    "median_ae": 133236.875
+  },
+  "two_stage": {
+    "mae": 286455.47811109526,
+    "rmse": 917716.7673485685,
+    "r2": 0.6325555085816543,
+    "mape": 0.37159506601988795,
+    "median_ae": 130800.5971422689
+  },
+  "delta_mae": 8235.119866893394,
+  "delta_pct": 2.794496982054548,
+  "delta_rmse": 66504.65140227659,
+  "delta_r2": 0.05518522620934607,
+  "delta_median_ae": 2436.2778577310964,
+  "by_band": {
+    "1_<500k": {
+      "n": 321,
+      "baseline_mae": 398379.14894859813,
+      "two_stage_mae": 396148.4057454075,
+      "baseline_median_ae": 312078.5625,
+      "two_stage_median_ae": 312776.65869577497,
+      "n_check_equal": true
+    },
+    "2_500k-2M": {
+      "n": 3246,
+      "baseline_mae": 171200.30384511707,
+      "two_stage_mae": 166764.86622632417,
+      "baseline_median_ae": 110468.78125,
+      "two_stage_median_ae": 108122.01961342944,
+      "n_check_equal": true
+    },
+    "3_2M-5M": {
+      "n": 251,
+      "baseline_mae": 865685.1484063745,
+      "two_stage_mae": 845635.1594344772,
+      "baseline_median_ae": 688837.75,
+      "two_stage_median_ae": 650594.3462684015,
+      "n_check_equal": true
+    },
+    "4_>=5M": {
+      "n": 55,
+      "baseline_mae": 4371887.6477272725,
+      "two_stage_mae": 4158277.230750806,
+      "baseline_median_ae": 2892216.75,
+      "two_stage_median_ae": 2762652.1326797605,
+      "n_check_equal": true
+    }
+  },
+  "by_borough": {
+    "Bronx": {
+      "n": 410,
+      "baseline_mae": 170039.64169207317,
+      "two_stage_mae": 167097.72054030423
+    },
+    "Brooklyn": {
+      "n": 1120,
+      "baseline_mae": 432200.2760323661,
+      "two_stage_mae": 427790.24098864425
+    },
+    "Manhattan": {
+      "n": 46,
+      "baseline_mae": 3780009.2663043477,
+      "two_stage_mae": 3533278.4245357006
+    },
+    "Queens": {
+      "n": 1614,
+      "baseline_mae": 200254.1252904275,
+      "two_stage_mae": 192930.88455839473
+    },
+    "Staten Island": {
+      "n": 683,
+      "baseline_mae": 132453.20534407027,
+      "two_stage_mae": 128675.95342543843
+    }
+  }
+}

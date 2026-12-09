@@ -1,0 +1,362 @@
+{
+  "sales": {
+    "dataset": "property_sales_2025",
+    "rows": 84693,
+    "columns": 30,
+    "column_names": [
+      "borough",
+      "neighborhood",
+      "building_class_category",
+      "tax_class_as_of_final_roll",
+      "block",
+      "lot",
+      "ease_ment",
+      "building_class_as_of_final",
+      "address",
+      "apartment_number",
+      "zip_code",
+      "residential_units",
+      "commercial_units",
+      "total_units",
+      "land_square_feet",
+      "gross_square_feet",
+      "year_built",
+      "tax_class_at_time_of_sale",
+      "building_class_at_time_of",
+      "sale_price",
+      "sale_date",
+      "latitude",
+      "longitude",
+      "community_board",
+      "council_district",
+      "bin",
+      "bbl",
+      "census_tract_2020",
+      "nta",
+      "row_order"
+    ],
+    "duplicate_full_rows": 0,
+    "null_counts": {
+      "borough": 0,
+      "neighborhood": 0,
+      "building_class_category": 0,
+      "tax_class_as_of_final_roll": 0,
+      "block": 0,
+      "lot": 0,
+      "ease_ment": 84693,
+      "building_class_as_of_final": 0,
+      "address": 0,
+      "apartment_number": 64016,
+      "zip_code": 19,
+      "residential_units": 20663,
+      "commercial_units": 35205,
+      "total_units": 17510,
+      "land_square_feet": 38358,
+      "gross_square_feet": 38356,
+      "year_built": 5539,
+      "tax_class_at_time_of_sale": 0,
+      "building_class_at_time_of": 0,
+      "sale_price": 0,
+      "sale_date": 0,
+      "latitude": 1719,
+      "longitude": 1719,
+      "community_board": 1719,
+      "council_district": 1719,
+      "bin": 2071,
+      "bbl": 2071,
+      "census_tract_2020": 1719,
+      "nta": 1719,
+      "row_order": 0
+    },
+    "null_percent": {
+      "borough": 0.0,
+      "neighborhood": 0.0,
+      "building_class_category": 0.0,
+      "tax_class_as_of_final_roll": 0.0,
+      "block": 0.0,
+      "lot": 0.0,
+      "ease_ment": 100.0,
+      "building_class_as_of_final": 0.0,
+      "address": 0.0,
+      "apartment_number": 75.59,
+      "zip_code": 0.02,
+      "residential_units": 24.4,
+      "commercial_units": 41.57,
+      "total_units": 20.67,
+      "land_square_feet": 45.29,
+      "gross_square_feet": 45.29,
+      "year_built": 6.54,
+      "tax_class_at_time_of_sale": 0.0,
+      "building_class_at_time_of": 0.0,
+      "sale_price": 0.0,
+      "sale_date": 0.0,
+      "latitude": 2.03,
+      "longitude": 2.03,
+      "community_board": 2.03,
+      "council_district": 2.03,
+      "bin": 2.45,
+      "bbl": 2.45,
+      "census_tract_2020": 2.03,
+      "nta": 2.03,
+      "row_order": 0.0
+    },
+    "numeric_parse": {
+      "borough": {
+        "non_null": 84693,
+        "cast_failures": 0
+      },
+      "block": {
+        "non_null": 84693,
+        "cast_failures": 0
+      },
+      "lot": {
+        "non_null": 84693,
+        "cast_failures": 0
+      },
+      "residential_units": {
+        "non_null": 64030,
+        "cast_failures": 0
+      },
+      "commercial_units": {
+        "non_null": 49488,
+        "cast_failures": 0
+      },
+      "total_units": {
+        "non_null": 67183,
+        "cast_failures": 0
+      },
+      "land_square_feet": {
+        "non_null": 46335,
+        "cast_failures": 45831
+      },
+      "gross_square_feet": {
+        "non_null": 46337,
+        "cast_failures": 42738
+      },
+      "year_built": {
+        "non_null": 79154,
+        "cast_failures": 0
+      },
+      "sale_price": {
+        "non_null": 84693,
+        "cast_failures": 0
+      },
+      "latitude": {
+        "non_null": 82974,
+        "cast_failures": 0
+      },
+      "longitude": {
+        "non_null": 82974,
+        "cast_failures": 0
+      },
+      "community_board": {
+        "non_null": 82974,
+        "cast_failures": 0
+      },
+      "council_district": {
+        "non_null": 82974,
+        "cast_failures": 0
+      },
+      "bin": {
+        "non_null": 82622,
+        "cast_failures": 0
+      },
+      "census_tract_2020": {
+        "non_null": 82974,
+        "cast_failures": 0
+      }
+    },
+    "elapsed_sec": 34.39
+  },
+  "pluto": {
+    "dataset": "pluto_26v2",
+    "rows": 858312,
+    "columns": 26,
+    "column_names": [
+      "BBL",
+      "borough",
+      "address",
+      "postcode",
+      "bldgclass",
+      "landuse",
+      "zonedist1",
+      "ownertype",
+      "lotarea",
+      "bldgarea",
+      "resarea",
+      "numbldgs",
+      "numfloors",
+      "unitsres",
+      "unitstotal",
+      "lotfront",
+      "lotdepth",
+      "bldgfront",
+      "bldgdepth",
+      "assessland",
+      "assesstot",
+      "yearbuilt",
+      "yearalter1",
+      "yearalter2",
+      "latitude",
+      "longitude"
+    ],
+    "duplicate_full_rows": 0,
+    "null_counts": {
+      "BBL": 0,
+      "borough": 0,
+      "address": 420,
+      "postcode": 1814,
+      "bldgclass": 308,
+      "landuse": 2677,
+      "zonedist1": 1480,
+      "ownertype": 822471,
+      "lotarea": 679,
+      "bldgarea": 331,
+      "resarea": 46272,
+      "numbldgs": 677,
+      "numfloors": 42209,
+      "unitsres": 408,
+      "unitstotal": 407,
+      "lotfront": 679,
+      "lotdepth": 679,
+      "bldgfront": 679,
+      "bldgdepth": 679,
+      "assessland": 310,
+      "assesstot": 310,
+      "yearbuilt": 310,
+      "yearalter1": 310,
+      "yearalter2": 310,
+      "latitude": 1185,
+      "longitude": 1185
+    },
+    "null_percent": {
+      "BBL": 0.0,
+      "borough": 0.0,
+      "address": 0.05,
+      "postcode": 0.21,
+      "bldgclass": 0.04,
+      "landuse": 0.31,
+      "zonedist1": 0.17,
+      "ownertype": 95.82,
+      "lotarea": 0.08,
+      "bldgarea": 0.04,
+      "resarea": 5.39,
+      "numbldgs": 0.08,
+      "numfloors": 4.92,
+      "unitsres": 0.05,
+      "unitstotal": 0.05,
+      "lotfront": 0.08,
+      "lotdepth": 0.08,
+      "bldgfront": 0.08,
+      "bldgdepth": 0.08,
+      "assessland": 0.04,
+      "assesstot": 0.04,
+      "yearbuilt": 0.04,
+      "yearalter1": 0.04,
+      "yearalter2": 0.04,
+      "latitude": 0.14,
+      "longitude": 0.14
+    },
+    "numeric_parse": {
+      "lotarea": {
+        "non_null": 857633,
+        "cast_failures": 845032
+      },
+      "bldgarea": {
+        "non_null": 857981,
+        "cast_failures": 787957
+      },
+      "resarea": {
+        "non_null": 812040,
+        "cast_failures": 721334
+      },
+      "numbldgs": {
+        "non_null": 857635,
+        "cast_failures": 1
+      },
+      "numfloors": {
+        "non_null": 816103,
+        "cast_failures": 0
+      },
+      "unitsres": {
+        "non_null": 857904,
+        "cast_failures": 91
+      },
+      "unitstotal": {
+        "non_null": 857905,
+        "cast_failures": 105
+      },
+      "lotfront": {
+        "non_null": 857633,
+        "cast_failures": 467
+      },
+      "lotdepth": {
+        "non_null": 857633,
+        "cast_failures": 577
+      },
+      "bldgfront": {
+        "non_null": 857633,
+        "cast_failures": 32
+      },
+      "bldgdepth": {
+        "non_null": 857633,
+        "cast_failures": 31
+      },
+      "assessland": {
+        "non_null": 858002,
+        "cast_failures": 0
+      },
+      "assesstot": {
+        "non_null": 858002,
+        "cast_failures": 0
+      },
+      "yearbuilt": {
+        "non_null": 858002,
+        "cast_failures": 0
+      },
+      "yearalter1": {
+        "non_null": 858002,
+        "cast_failures": 107938
+      },
+      "yearalter2": {
+        "non_null": 858002,
+        "cast_failures": 16957
+      },
+      "latitude": {
+        "non_null": 857127,
+        "cast_failures": 0
+      },
+      "longitude": {
+        "non_null": 857127,
+        "cast_failures": 0
+      }
+    },
+    "elapsed_sec": 119.17
+  },
+  "sales_key_uniqueness": {
+    "key": "bbl_norm",
+    "rows": 84693,
+    "distinct_keys": 51255,
+    "duplicate_keys": 31367,
+    "null_keys": 2071
+  },
+  "pluto_key_uniqueness": {
+    "key": "bbl_norm",
+    "rows": 858312,
+    "distinct_keys": 858312,
+    "duplicate_keys": 0,
+    "null_keys": 0
+  },
+  "sales_descriptive": {
+    "sale_price": {
+      "mean": 2066002.377528249,
+      "min": 0.0,
+      "max": 1080000000.0
+    },
+    "gross_square_feet": {
+      "mean": 5069.614411809137,
+      "min": 0.0,
+      "max": 1545708.0
+    }
+  }
+}

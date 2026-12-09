@@ -1,0 +1,20 @@
+{
+  "train": {
+    "n": 15556,
+    "p05": 68.0672,
+    "median": 100.0,
+    "p95": 156.7797,
+    "spearman_with_target": 0.4844
+  },
+  "test": {
+    "n": 3873,
+    "p05": 67.7966,
+    "median": 100.0,
+    "p95": 157.8947,
+    "spearman_with_target": 0.5
+  },
+  "spearman_index_vs_dist_midtown": -0.303,
+  "spearman_index_vs_dist_wall": -0.189,
+  "n_unique_values": 499,
+  "note": "Tidak ada kolom ZIP/BBL/tanggal pada CSV ini, sehingga skema OOF tidak dapat direkonstruksi. Audit terbatas pada dokumentasi dan statistik."
+}

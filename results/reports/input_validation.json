@@ -1,0 +1,240 @@
+{
+  "generated_utc": "2026-12-08T18:40:44+00:00",
+  "spark": {
+    "spark_version": "3.5.3",
+    "master": "local[*]",
+    "app_name": "NYCPropertyValidation",
+    "default_parallelism": 4,
+    "spark.sql.shuffle.partitions": "8",
+    "spark.driver.memory": "5g",
+    "spark.seed": 42,
+    "spark_config": {
+      "spark.app.id": "local-1796755243575",
+      "spark.ui.showConsoleProgress": "false",
+      "spark.executor.extraJavaOptions": "-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false -Duser.timezone=UTC",
+      "spark.driver.extraJavaOptions": "-Djava.net.preferIPv6Addresses=false -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false -Duser.timezone=UTC",
+      "spark.app.startTime": "1796755241938",
+      "spark.executor.id": "driver",
+      "spark.app.submitTime": "1796755241711",
+      "spark.driver.memory": "5g",
+      "spark.sql.execution.arrow.maxRecordsPerBatch": "10000",
+      "spark.pyspark.python": "/opt/venv/bin/python",
+      "spark.driver.port": "36885",
+      "spark.app.name": "NYCPropertyValidation",
+      "spark.rdd.compress": "True",
+      "spark.serializer.objectStreamReset": "100",
+      "spark.driver.host": "7bf02c0c514e",
+      "spark.master": "local[*]",
+      "spark.submit.pyFiles": "",
+      "spark.submit.deployMode": "client",
+      "spark.sql.session.timeZone": "UTC",
+      "spark.pyspark.driver.python": "/opt/venv/bin/python",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.execution.arrow.pyspark.enabled": "true"
+    }
+  },
+  "input_file": {
+    "path": "/workspace/data/input/nyc_housing_model_ready.csv",
+    "size_bytes": 2096580,
+    "sha256": "f50d7273408fe874011988c69b68251a872737ba2dfacd714ef63bca3c80b2cb"
+  },
+  "columns": {
+    "actual": [
+      "gross_square_feet",
+      "numfloors",
+      "property_age",
+      "lotarea",
+      "zip_price_index_oof",
+      "dist_midtown_km",
+      "dist_wall_street_km",
+      "borough_name",
+      "family_type",
+      "sale_price",
+      "data_split"
+    ],
+    "missing": [],
+    "extra": []
+  },
+  "shape": {
+    "rows": 19429,
+    "columns": 11
+  },
+  "schema": {
+    "gross_square_feet": "double",
+    "numfloors": "double",
+    "property_age": "double",
+    "lotarea": "double",
+    "zip_price_index_oof": "double",
+    "dist_midtown_km": "double",
+    "dist_wall_street_km": "double",
+    "borough_name": "string",
+    "family_type": "string",
+    "sale_price": "bigint",
+    "data_split": "string"
+  },
+  "missing_values": {
+    "gross_square_feet": 110,
+    "numfloors": 206,
+    "property_age": 56,
+    "lotarea": 76,
+    "zip_price_index_oof": 0,
+    "dist_midtown_km": 0,
+    "dist_wall_street_km": 0,
+    "borough_name": 0,
+    "family_type": 0,
+    "sale_price": 0,
+    "data_split": 0
+  },
+  "duplicates": {
+    "distinct_rows": 19426,
+    "duplicate_rows_beyond_first": 3,
+    "duplicate_groups_by_split": {
+      "test": 2,
+      "train": 4
+    }
+  },
+  "split_distribution": {
+    "test": 3873,
+    "train": 15556
+  },
+  "family_type": {
+    "raw_values": {
+      "3 Family": 2037,
+      "1 Family": 10022,
+      "2 Family": 7370
+    },
+    "mapping": {
+      "1 Family": 1,
+      "2 Family": 2,
+      "3 Family": 3
+    },
+    "unknown_values": []
+  },
+  "sale_price": {
+    "min": 10000.0,
+    "max": 46000000.0,
+    "mean": 1153127.5452159143,
+    "null": 0.0,
+    "non_positive": 0.0
+  },
+  "numeric_describe": {
+    "gross_square_feet": {
+      "count": 19319,
+      "mean": 1996.8951,
+      "std": 955.025,
+      "min": 136.0,
+      "q25": 1344.0,
+      "median": 1800.0,
+      "q75": 2400.0,
+      "max": 43504.0
+    },
+    "numfloors": {
+      "count": 19223,
+      "mean": 2.1253,
+      "std": 0.5626,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 2.0,
+      "q75": 2.5,
+      "max": 9.0
+    },
+    "property_age": {
+      "count": 19373,
+      "mean": 83.4853,
+      "std": 31.6396,
+      "min": 0.0,
+      "q25": 65.0,
+      "median": 92.0,
+      "q75": 105.0,
+      "max": 225.0
+    },
+    "lotarea": {
+      "count": 19353,
+      "mean": 3097.5252,
+      "std": 2179.3926,
+      "min": 297.0,
+      "q25": 2000.0,
+      "median": 2500.0,
+      "q75": 3990.0,
+      "max": 88945.0
+    },
+    "zip_price_index_oof": {
+      "count": 19429,
+      "mean": 104.9652,
+      "std": 32.7731,
+      "min": 55.46218487394958,
+      "q25": 84.44444444444444,
+      "median": 100.0,
+      "q75": 115.83333333333333,
+      "max": 491.52542372881356
+    },
+    "dist_midtown_km": {
+      "count": 19429,
+      "mean": 16.535,
+      "std": 5.6896,
+      "min": 0.5842925755825138,
+      "q25": 12.933329241270377,
+      "median": 16.293161651083675,
+      "q75": 19.833201095981806,
+      "max": 36.16171906129103
+    },
+    "dist_wall_street_km": {
+      "count": 19429,
+      "mean": 15.6078,
+      "std": 5.7128,
+      "min": 1.6200438759173303,
+      "q25": 11.186214691377717,
+      "median": 15.288071785743357,
+      "q75": 20.36227935285239,
+      "max": 30.441940268425938
+    },
+    "sale_price": {
+      "count": 19429,
+      "mean": 1153127.5452,
+      "std": 1256267.2751,
+      "min": 10000.0,
+      "q25": 689000.0,
+      "median": 898000.0,
+      "q75": 1250000.0,
+      "max": 46000000.0
+    }
+  },
+  "borough_name": {
+    "Brooklyn": 5572,
+    "Staten Island": 3566,
+    "Manhattan": 237,
+    "Queens": 7918,
+    "Bronx": 2136
+  },
+  "borough_by_split": {
+    "Manhattan|test": 46,
+    "Brooklyn|train": 4452,
+    "Bronx|train": 1726,
+    "Staten Island|test": 683,
+    "Queens|test": 1614,
+    "Staten Island|train": 2883,
+    "Bronx|test": 410,
+    "Brooklyn|test": 1120,
+    "Queens|train": 6304,
+    "Manhattan|train": 191
+  },
+  "extreme_values": {
+    "property_age": {
+      "non_positive": 75
+    },
+    "property_age_over_300": 0,
+    "gross_sqft_over_10000": 9,
+    "lotarea_over_100000": 0
+  },
+  "identifier_columns": [
+    "zip_price_index_oof"
+  ],
+  "identifier_note": "Tidak ada kolom ZIP mentah/BBL/tanggal transaksi; zip_price_index_oof hanya tersedia sebagai skor yang sudah dihitung. Skema OOF tidak dapat dihitung ulang dari file ini.",
+  "validated_output": "/workspace/data/interim/validated/nyc_housing_validated.parquet",
+  "problems": [],
+  "warnings": [
+    "3 baris duplikat penuh; semua berada di dalam split yang sama",
+    "terdapat nilai non-positif pada fitur luas/lantai; dipertahankan, hanya dilaporkan"
+  ],
+  "status": "PASS"
+}

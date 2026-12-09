@@ -1,0 +1,23 @@
+{
+  "rows": 19429,
+  "columns": 62,
+  "numeric_columns_eda": [
+    "sale_price",
+    "gross_square_feet",
+    "lotarea",
+    "yearbuilt",
+    "numfloors",
+    "unitsres",
+    "unitstotal",
+    "assesstot",
+    "assessland"
+  ],
+  "categorical_columns_eda": [
+    "borough_code",
+    "family_type",
+    "bldgclass",
+    "zonedist1",
+    "nta"
+  ],
+  "elapsed_sec": 29.37
+}

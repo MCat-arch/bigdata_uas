@@ -1,0 +1,61 @@
+{
+  "mae": 294690.59797798865,
+  "rmse": 984221.4187508471,
+  "r2": 0.5773702823723063,
+  "mape": 0.3778238566801243,
+  "per_borough": {
+    "Manhattan": {
+      "mae": 3780009.27,
+      "rmse": 7555928.56,
+      "n": 46
+    },
+    "Brooklyn": {
+      "mae": 432200.28,
+      "rmse": 857782.27,
+      "n": 1120
+    },
+    "Queens": {
+      "mae": 200254.13,
+      "rmse": 389501.87,
+      "n": 1614
+    },
+    "Bronx": {
+      "mae": 170039.64,
+      "rmse": 254342.99,
+      "n": 410
+    },
+    "Staten Island": {
+      "mae": 132453.21,
+      "rmse": 209712.0,
+      "n": 683
+    }
+  },
+  "reload_check": {
+    "rows": 5,
+    "predictions": [
+      {
+        "actual": 999999.0,
+        "prediction": 1058571.125
+      },
+      {
+        "actual": 905000.0,
+        "prediction": 805242.125
+      },
+      {
+        "actual": 955000.0,
+        "prediction": 744473.5625
+      },
+      {
+        "actual": 1280000.0,
+        "prediction": 1003427.9375
+      },
+      {
+        "actual": 900000.0,
+        "prediction": 915641.375
+      }
+    ]
+  },
+  "n_test": 3873,
+  "note_rmse_r2": "RMSE dan R2 pada test sangat dipengaruhi beberapa transaksi ekstrem (harga maksimum test 46 juta USD); MAE lebih stabil sebagai ukuran tipikal.",
+  "generated_utc": "2026-12-09T10:42:51+00:00"
+}

@@ -1,0 +1,95 @@
+26/12/07 03:25:46 WARN Utils: Your hostname, ThinkPadT470 resolves to a loopback address: 127.0.1.1; using 172.27.220.74 instead (on interface eth0)
+26/12/07 03:25:46 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/07 03:25:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-07 10:26:15,107 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.8, 'device': 'cpu', 'gamma': 0.1, 'learning_rate': 0.1, 'max_depth': 6, 'min_child_weight': 4, 'reg_alpha': 0.0, 'reg_lambda': 1.0, 'subsample': 0.8, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 200}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:26:24,594 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:26:25] Task 0 got rank 0
+[10:26:25] Task 3 got rank 3
+[10:26:25] Task 1 got rank 1
+[10:26:25] Task 2 got rank 2
+2026-12-07 10:26:31,231 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:26:33,806 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:34,450 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:34,954 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:35,584 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:36,284 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:37,033 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:37,631 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:38,209 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:38,845 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.8, 'device': 'cpu', 'gamma': 0.1, 'learning_rate': 0.05, 'max_depth': 4, 'min_child_weight': 5, 'reg_alpha': 0.0, 'reg_lambda': 1.5, 'subsample': 0.8, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 500}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:26:39,984 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:26:41] Task 2 got rank 2
+[10:26:41] Task 1 got rank 1[10:26:41] Task 0 got rank 0
+
+[10:26:41] Task 3 got rank 3
+2026-12-07 10:26:48,532 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:26:49,166 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:49,614 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:50,012 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:50,461 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:50,900 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:51,345 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:51,807 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:52,264 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:26:52,811 INFO XGBoost-PySpark: _fit Running xgboost-2.1.4 on 4 workers with
+	booster params: {'objective': 'reg:squarederror', 'colsample_bytree': 0.6, 'device': 'cpu', 'gamma': 0.2, 'learning_rate': 0.02, 'max_depth': 8, 'min_child_weight': 8, 'reg_alpha': 1.0, 'reg_lambda': 2.0, 'subsample': 0.72, 'verbosity': 0, 'seed': 42, 'nthread': 1}
+	train_call_kwargs_params: {'verbose_eval': True, 'num_boost_round': 1000}
+	dmatrix_kwargs: {'nthread': 1, 'missing': nan}
+2026-12-07 10:26:53,472 INFO XGBoost-PySpark: _train_booster Training on CPUs
+[10:26:54] Task 2 got rank 2[10:26:54] Task 0 got rank 0
+
+[10:26:54] Task 1 got rank 1
+[10:26:54] Task 3 got rank 3
+2026-12-07 10:27:22,216 INFO XGBoost-PySpark: _fit Finished xgboost training!
+2026-12-07 10:27:23,379 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:23,825 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:24,258 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:24,754 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:25,301 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:26,162 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:27,030 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+2026-12-07 10:27:27,994 INFO XGBoost-PySpark: predict_udf Do the inference on the CPUs
+[screening] A_wuxi_inspired ...
+  val MAE 284,198 | RMSE 583,012 | R2 0.7579 | 19.05s
+[screening] B_moderate ...
+  val MAE 284,109 | RMSE 593,180 | R2 0.7494 | 9.91s
+[screening] C_lisbon_inspired ...
+  val MAE 277,429 | RMSE 572,932 | R2 0.7662 | 29.94s
+best: C_lisbon_inspired (val MAE 277,429)
+written: /mnt/d/nyc-property-xgboost/data/output/experiment_results/candidate_screening.csv
+26/12/07 03:27:29 WARN JavaUtils: Attempt to delete using native Unix OS command failed for path = /tmp/spark-5569fd19-f8e2-4d07-a952-0e46e512ff21. Falling back to Java IO way
+java.io.IOException: Failed to delete: /tmp/spark-5569fd19-f8e2-4d07-a952-0e46e512ff21
+	at org.apache.spark.network.util.JavaUtils.deleteRecursivelyUsingUnixNative(JavaUtils.java:174)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:109)
+	at org.apache.spark.network.util.JavaUtils.deleteRecursively(JavaUtils.java:90)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively(SparkFileUtils.scala:121)
+	at org.apache.spark.util.SparkFileUtils.deleteRecursively$(SparkFileUtils.scala:120)
+	at org.apache.spark.util.Utils$.deleteRecursively(Utils.scala:1126)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4(ShutdownHookManager.scala:65)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$4$adapted(ShutdownHookManager.scala:62)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.util.ShutdownHookManager$.$anonfun$new$2(ShutdownHookManager.scala:62)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:214)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:188)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at scala.util.Try$.apply(Try.scala:213)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:188)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:178)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)

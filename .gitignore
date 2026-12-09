@@ -10,11 +10,15 @@ metastore_db/
 derby.log
 *.crc
 
-# Data, model, dan hasil (lokal, tidak di-commit)
-data/
-models/
-results/
+# Data, model, dan hasil ikut di-commit (file besar memakai Git LFS)
 screenshots/
+
+# Artefak sementara Spark/Hadoop
+*.crc
+_SUCCESS
+_committed_*
+_started_*
+*.tmp
 
 # Dokumen dan arsip
 *.docx

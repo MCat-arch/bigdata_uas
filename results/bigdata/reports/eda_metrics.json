@@ -1,0 +1,308 @@
+{
+  "rows": 19429,
+  "descriptive": {
+    "sale_price": {
+      "n": 19429.0,
+      "mean": 1153127.55,
+      "std": 1256267.28,
+      "min": 10000.0,
+      "q1": 690000.0,
+      "median": 899000.0,
+      "q3": 1250000.0,
+      "max": 46000000.0
+    },
+    "gross_square_feet": {
+      "n": 19319.0,
+      "mean": 1996.9,
+      "std": 955.03,
+      "min": 136.0,
+      "q1": 1344.0,
+      "median": 1800.0,
+      "q3": 2400.0,
+      "max": 43504.0
+    },
+    "lotarea": {
+      "n": 19353.0,
+      "mean": 3097.53,
+      "std": 2179.39,
+      "min": 297.0,
+      "q1": 2000.0,
+      "median": 2500.0,
+      "q3": 4000.0,
+      "max": 88945.0
+    },
+    "yearbuilt": {
+      "n": 19418.0,
+      "mean": 1941.71,
+      "std": 31.86,
+      "min": 1800.0,
+      "q1": 1920.0,
+      "median": 1935.0,
+      "q3": 1960.0,
+      "max": 2026.0
+    },
+    "numfloors": {
+      "n": 19223.0,
+      "mean": 2.13,
+      "std": 0.56,
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 2.0,
+      "q3": 2.5,
+      "max": 9.0
+    },
+    "unitsres": {
+      "n": 19347.0,
+      "mean": 2.18,
+      "std": 15.53,
+      "min": 0.0,
+      "q1": 1.0,
+      "median": 1.0,
+      "q3": 2.0,
+      "max": 539.0
+    },
+    "unitstotal": {
+      "n": 19347.0,
+      "mean": 2.22,
+      "std": 15.64,
+      "min": 0.0,
+      "q1": 1.0,
+      "median": 2.0,
+      "q3": 2.0,
+      "max": 539.0
+    },
+    "assesstot": {
+      "n": 19381.0,
+      "mean": 122497.0,
+      "std": 991739.4,
+      "min": 2460.0,
+      "q1": 45180.0,
+      "median": 56820.0,
+      "q3": 77340.0,
+      "max": 23030473.0
+    },
+    "assessland": {
+      "n": 19381.0,
+      "mean": 31226.6,
+      "std": 299105.02,
+      "min": 360.0,
+      "q1": 9900.0,
+      "median": 12840.0,
+      "q3": 17340.0,
+      "max": 6963300.0
+    }
+  },
+  "missing_pct": {
+    "apartment_number": 100.0,
+    "ease_ment": 100.0,
+    "ownertype": 99.91,
+    "resarea": 92.96,
+    "yearalter1": 9.51,
+    "yearalter2": 1.43,
+    "bin": 1.37,
+    "longitude": 1.15,
+    "council_district": 1.15,
+    "nta": 1.15,
+    "census_tract_2020": 1.15,
+    "community_board": 1.15,
+    "latitude": 1.15,
+    "numfloors": 1.06,
+    "bldgarea": 0.57,
+    "gross_square_feet": 0.57,
+    "lotfront": 0.43,
+    "numbldgs": 0.42,
+    "unitstotal": 0.42,
+    "unitsres": 0.42,
+    "residential_units": 0.39,
+    "lotarea": 0.39,
+    "total_units": 0.39,
+    "commercial_units": 0.39,
+    "land_square_feet": 0.39,
+    "zonedist1": 0.29,
+    "lotdepth": 0.27,
+    "latitude_pluto": 0.27,
+    "postcode": 0.27,
+    "longitude_pluto": 0.27,
+    "landuse": 0.25,
+    "assessland": 0.25,
+    "address_pluto": 0.25,
+    "bldgclass": 0.25,
+    "borough_pluto": 0.25,
+    "assesstot": 0.25,
+    "bldgdepth": 0.25,
+    "bldgfront": 0.25,
+    "yearbuilt": 0.06,
+    "year_built": 0.06,
+    "tax_class_as_of_final_roll": 0.0,
+    "block": 0.0,
+    "neighborhood": 0.0,
+    "building_class_as_of_final": 0.0,
+    "zip_code": 0.0,
+    "building_class_category": 0.0,
+    "family_type": 0.0,
+    "bbl": 0.0,
+    "sale_price": 0.0,
+    "sale_date": 0.0,
+    "tax_class_at_time_of_sale": 0.0,
+    "building_class_at_time_of": 0.0,
+    "address": 0.0,
+    "borough": 0.0,
+    "lot": 0.0,
+    "borough_code": 0.0,
+    "price_outlier_flag": 0.0,
+    "pluto_matched": 0.0,
+    "lotarea_src": 0.0,
+    "bldgarea_src": 0.0,
+    "yearbuilt_src": 0.0,
+    "row_order": 0.0
+  },
+  "price_distribution": {
+    "<500k": 1726,
+    "500k-1jt": 10616,
+    "1-2jt": 5585,
+    "2-3jt": 856,
+    "3-5jt": 377,
+    "5-7.5jt": 153,
+    "7.5-10jt": 52,
+    ">=10jt": 64
+  },
+  "by_borough": {
+    "Manhattan": {
+      "n": 237,
+      "median": 5250000.0,
+      "mean": 6789391.26,
+      "q1": 2500000.0,
+      "q3": 8750000.0,
+      "share_pct": 1.22
+    },
+    "Brooklyn": {
+      "n": 5572,
+      "median": 1180000.0,
+      "mean": 1513937.35,
+      "q1": 815000.0,
+      "q3": 1768772.0,
+      "share_pct": 28.68
+    },
+    "Queens": {
+      "n": 7918,
+      "median": 900000.0,
+      "mean": 983013.26,
+      "q1": 705000.0,
+      "q3": 1200000.0,
+      "share_pct": 40.75
+    },
+    "Bronx": {
+      "n": 2136,
+      "median": 760000.0,
+      "mean": 806913.25,
+      "q1": 611737.5,
+      "q3": 950000.0,
+      "share_pct": 10.99
+    },
+    "Staten Island": {
+      "n": 3566,
+      "median": 746875.0,
+      "mean": 799861.11,
+      "q1": 610000.0,
+      "q3": 917375.0,
+      "share_pct": 18.35
+    }
+  },
+  "by_family_type": {
+    "3 Family": {
+      "n": 2037,
+      "median": 1270000.0,
+      "mean": 1529990.27,
+      "q1": 950000.0,
+      "q3": 1710000.0,
+      "share_pct": 10.48
+    },
+    "2 Family": {
+      "n": 7370,
+      "median": 990000.0,
+      "mean": 1207972.15,
+      "q1": 780000.0,
+      "q3": 1349795.25,
+      "share_pct": 37.93
+    },
+    "1 Family": {
+      "n": 10022,
+      "median": 783375.0,
+      "mean": 1036197.38,
+      "q1": 635000.0,
+      "q3": 999000.0,
+      "share_pct": 51.58
+    }
+  },
+  "spearman": {
+    "gross_square_feet": 0.5475,
+    "lotarea": 0.075,
+    "yearbuilt": -0.1275,
+    "numfloors": 0.2339,
+    "unitsres": 0.2985,
+    "unitstotal": 0.3111,
+    "assesstot": 0.7476,
+    "assessland": 0.5751
+  },
+  "eta_squared": {
+    "borough_code": 0.1786,
+    "family_type": 0.0523,
+    "bldgclass": 0.1724,
+    "zonedist1": 0.2139,
+    "nta": 0.3781
+  },
+  "vif": [
+    {
+      "feature": "lotarea",
+      "vif": 1.133,
+      "n_complete": 19131
+    },
+    {
+      "feature": "gross_square_feet",
+      "vif": 1.578,
+      "n_complete": 19131
+    },
+    {
+      "feature": "yearbuilt",
+      "vif": 1.029,
+      "n_complete": 19131
+    },
+    {
+      "feature": "numfloors",
+      "vif": 1.429,
+      "n_complete": 19131
+    },
+    {
+      "feature": "unitsres",
+      "vif": 55.97,
+      "n_complete": 19131
+    },
+    {
+      "feature": "unitstotal",
+      "vif": 57.208,
+      "n_complete": 19131
+    }
+  ],
+  "outliers": {
+    "log_iqr_range": [
+      282981,
+      3047905
+    ],
+    "log_iqr_flagged": 1069,
+    "linear_iqr_range": [
+      -150000,
+      2090000
+    ],
+    "linear_iqr_flagged": 1430,
+    "price_outlier_flag_sum": 1069,
+    "skewness": 11.149
+  },
+  "property_age": {
+    "count": 19373,
+    "median": 92.0,
+    "mean": 83.5,
+    "ge_100": 7592,
+    "ge_100_pct": 39.08
+  },
+  "elapsed_sec": 29.37
+}

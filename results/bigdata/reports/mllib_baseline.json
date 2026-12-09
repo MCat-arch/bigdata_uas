@@ -1,0 +1,442 @@
+{
+  "generated_utc": "2026-12-08T18:21:26+00:00",
+  "dataset_hdfs": "hdfs://localhost:9000/nyc-property/processed/xgboost_model_input",
+  "dataset_source_local": "/workspace/data/interim/validated/nyc_housing_validated.parquet",
+  "dataset_source_local_relative": "data/interim/validated/nyc_housing_validated.parquet",
+  "dataset_staging_verification": {
+    "rows_source": 19429,
+    "rows_hdfs": 19429,
+    "source_only_rows": 0,
+    "hdfs_only_rows": 0,
+    "verified_columns": [
+      "gross_square_feet",
+      "numfloors",
+      "property_age",
+      "lotarea",
+      "zip_price_index_oof",
+      "dist_midtown_km",
+      "dist_wall_street_km",
+      "family_type",
+      "borough_name",
+      "sale_price",
+      "data_split"
+    ]
+  },
+  "candidate_dataset_note": "The raw-data model_ready_candidate was not used because its zip_price_index_oof values differ from the validated XGBoost input.",
+  "algorithm": [
+    "LinearRegression (Spark MLlib)",
+    "GBTRegressor (Spark MLlib)"
+  ],
+  "features": [
+    "gross_square_feet",
+    "numfloors",
+    "property_age",
+    "lotarea",
+    "zip_price_index_oof",
+    "dist_midtown_km",
+    "dist_wall_street_km",
+    "family_type"
+  ],
+  "categorical_features": [
+    "borough_name"
+  ],
+  "target": "sale_price",
+  "split": {
+    "train": 15556,
+    "test": 3873,
+    "source": "XGBoost validated input data_split"
+  },
+  "rows": 19429,
+  "preprocessing": "Imputer(median) + StringIndexer + OneHotEncoder + VectorAssembler (fit pada train)",
+  "family_type_mapping": {
+    "1 Family": 1,
+    "2 Family": 2,
+    "3 Family": 3
+  },
+  "spark": {
+    "spark_version": "3.5.3",
+    "master": "local[*]",
+    "app_name": "NYCPropertyMLlibBaseline",
+    "default_parallelism": 4,
+    "hadoop_fs": "hdfs://localhost:9000"
+  },
+  "results": {
+    "mllib_linear_regression": {
+      "mae": 366536.5782,
+      "rmse": 1081022.9997,
+      "r2": 0.490148,
+      "mape_pct": 46.3869,
+      "median_ae": 202268.3338,
+      "n_test": 3873,
+      "vector_size": 14,
+      "fit_seconds": 10.57,
+      "score_seconds": 2.55,
+      "per_borough": {
+        "Queens": {
+          "mae": 247209.066,
+          "rmse": 375549.0339,
+          "r2": 0.3213,
+          "mape_pct": 36.5158,
+          "median_ae": 184704.192,
+          "n": 1614
+        },
+        "Brooklyn": {
+          "mae": 500775.4773,
+          "rmse": 944897.0593,
+          "r2": 0.4547,
+          "mape_pct": 59.0857,
+          "median_ae": 285374.27,
+          "n": 1120
+        },
+        "Staten Island": {
+          "mae": 214483.7572,
+          "rmse": 303404.0583,
+          "r2": 0.0607,
+          "mape_pct": 51.548,
+          "median_ae": 153446.9517,
+          "n": 683
+        },
+        "Bronx": {
+          "mae": 238163.3554,
+          "rmse": 317425.2176,
+          "r2": 0.0041,
+          "mape_pct": 35.6883,
+          "median_ae": 191877.5245,
+          "n": 410
+        },
+        "Manhattan": {
+          "mae": 4686800.3952,
+          "rmse": 8333068.488,
+          "r2": 0.1753,
+          "mape_pct": 102.2712,
+          "median_ae": 2784570.5397,
+          "n": 46
+        }
+      },
+      "reload_check": [
+        {
+          "actual": 999999.0,
+          "prediction": 1086792.2146216931
+        },
+        {
+          "actual": 905000.0,
+          "prediction": 649145.6344476035
+        },
+        {
+          "actual": 955000.0,
+          "prediction": 365998.3651003517
+        },
+        {
+          "actual": 1280000.0,
+          "prediction": 1174190.4923502777
+        },
+        {
+          "actual": 900000.0,
+          "prediction": 768400.8428844509
+        }
+      ]
+    },
+    "mllib_gbt_regressor": {
+      "mae": 320436.2888,
+      "rmse": 1019131.1717,
+      "r2": 0.546858,
+      "mape_pct": 40.091,
+      "median_ae": 149173.5929,
+      "n_test": 3873,
+      "vector_size": 14,
+      "fit_seconds": 46.9,
+      "score_seconds": 1.15,
+      "per_borough": {
+        "Queens": {
+          "mae": 213452.1214,
+          "rmse": 373043.4868,
+          "r2": 0.3303,
+          "mape_pct": 32.4769,
+          "median_ae": 139464.92,
+          "n": 1614
+        },
+        "Brooklyn": {
+          "mae": 479433.7121,
+          "rmse": 947256.6356,
+          "r2": 0.452,
+          "mape_pct": 54.0037,
+          "median_ae": 235740.4666,
+          "n": 1120
+        },
+        "Staten Island": {
+          "mae": 150858.5844,
+          "rmse": 230777.2607,
+          "r2": 0.4566,
+          "mape_pct": 40.966,
+          "median_ae": 102880.2296,
+          "n": 683
+        },
+        "Bronx": {
+          "mae": 177813.9771,
+          "rmse": 277114.4231,
+          "r2": 0.2409,
+          "mape_pct": 28.9176,
+          "median_ae": 125784.3762,
+          "n": 410
+        },
+        "Manhattan": {
+          "mae": 3992002.6309,
+          "rmse": 7696936.5224,
+          "r2": 0.2964,
+          "mape_pct": 55.1006,
+          "median_ae": 1616724.0537,
+          "n": 46
+        }
+      },
+      "reload_check": [
+        {
+          "actual": 999999.0,
+          "prediction": 1046689.6065531492
+        },
+        {
+          "actual": 905000.0,
+          "prediction": 743960.1006598274
+        },
+        {
+          "actual": 955000.0,
+          "prediction": 708212.9416906814
+        },
+        {
+          "actual": 1280000.0,
+          "prediction": 915074.7907013309
+        },
+        {
+          "actual": 900000.0,
+          "prediction": 894373.2880657031
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "xgboost_baseline": {
+      "mae": 294690.59797798865,
+      "rmse": 984221.4187508471,
+      "r2": 0.5773702823723063,
+      "mape": 0.3778238566801243,
+      "median_ae": 133236.875
+    },
+    "xgboost_two_stage": {
+      "mae": 286455.4781110957,
+      "rmse": 917716.7673485684,
+      "r2": 0.6325555085816541,
+      "mape": 0.3715950660198896,
+      "median_ae": 130800.5971422689
+    },
+    "mllib_linear_regression": {
+      "mae": 366536.5782,
+      "rmse": 1081022.9997,
+      "r2": 0.490148,
+      "mape_pct": 46.3869,
+      "median_ae": 202268.3338,
+      "n_test": 3873,
+      "vector_size": 14,
+      "fit_seconds": 10.57,
+      "score_seconds": 2.55,
+      "per_borough": {
+        "Queens": {
+          "mae": 247209.066,
+          "rmse": 375549.0339,
+          "r2": 0.3213,
+          "mape_pct": 36.5158,
+          "median_ae": 184704.192,
+          "n": 1614
+        },
+        "Brooklyn": {
+          "mae": 500775.4773,
+          "rmse": 944897.0593,
+          "r2": 0.4547,
+          "mape_pct": 59.0857,
+          "median_ae": 285374.27,
+          "n": 1120
+        },
+        "Staten Island": {
+          "mae": 214483.7572,
+          "rmse": 303404.0583,
+          "r2": 0.0607,
+          "mape_pct": 51.548,
+          "median_ae": 153446.9517,
+          "n": 683
+        },
+        "Bronx": {
+          "mae": 238163.3554,
+          "rmse": 317425.2176,
+          "r2": 0.0041,
+          "mape_pct": 35.6883,
+          "median_ae": 191877.5245,
+          "n": 410
+        },
+        "Manhattan": {
+          "mae": 4686800.3952,
+          "rmse": 8333068.488,
+          "r2": 0.1753,
+          "mape_pct": 102.2712,
+          "median_ae": 2784570.5397,
+          "n": 46
+        }
+      },
+      "reload_check": [
+        {
+          "actual": 999999.0,
+          "prediction": 1086792.2146216931
+        },
+        {
+          "actual": 905000.0,
+          "prediction": 649145.6344476035
+        },
+        {
+          "actual": 955000.0,
+          "prediction": 365998.3651003517
+        },
+        {
+          "actual": 1280000.0,
+          "prediction": 1174190.4923502777
+        },
+        {
+          "actual": 900000.0,
+          "prediction": 768400.8428844509
+        }
+      ]
+    },
+    "mllib_gbt_regressor": {
+      "mae": 320436.2888,
+      "rmse": 1019131.1717,
+      "r2": 0.546858,
+      "mape_pct": 40.091,
+      "median_ae": 149173.5929,
+      "n_test": 3873,
+      "vector_size": 14,
+      "fit_seconds": 46.9,
+      "score_seconds": 1.15,
+      "per_borough": {
+        "Queens": {
+          "mae": 213452.1214,
+          "rmse": 373043.4868,
+          "r2": 0.3303,
+          "mape_pct": 32.4769,
+          "median_ae": 139464.92,
+          "n": 1614
+        },
+        "Brooklyn": {
+          "mae": 479433.7121,
+          "rmse": 947256.6356,
+          "r2": 0.452,
+          "mape_pct": 54.0037,
+          "median_ae": 235740.4666,
+          "n": 1120
+        },
+        "Staten Island": {
+          "mae": 150858.5844,
+          "rmse": 230777.2607,
+          "r2": 0.4566,
+          "mape_pct": 40.966,
+          "median_ae": 102880.2296,
+          "n": 683
+        },
+        "Bronx": {
+          "mae": 177813.9771,
+          "rmse": 277114.4231,
+          "r2": 0.2409,
+          "mape_pct": 28.9176,
+          "median_ae": 125784.3762,
+          "n": 410
+        },
+        "Manhattan": {
+          "mae": 3992002.6309,
+          "rmse": 7696936.5224,
+          "r2": 0.2964,
+          "mape_pct": 55.1006,
+          "median_ae": 1616724.0537,
+          "n": 46
+        }
+      },
+      "reload_check": [
+        {
+          "actual": 999999.0,
+          "prediction": 1046689.6065531492
+        },
+        {
+          "actual": 905000.0,
+          "prediction": 743960.1006598274
+        },
+        {
+          "actual": 955000.0,
+          "prediction": 708212.9416906814
+        },
+        {
+          "actual": 1280000.0,
+          "prediction": 915074.7907013309
+        },
+        {
+          "actual": 900000.0,
+          "prediction": 894373.2880657031
+        }
+      ]
+    }
+  },
+  "feature_importance_gbt": [
+    {
+      "feature": "lotarea",
+      "importance": 0.243537
+    },
+    {
+      "feature": "dist_wall_street_km",
+      "importance": 0.147047
+    },
+    {
+      "feature": "property_age",
+      "importance": 0.122413
+    },
+    {
+      "feature": "gross_square_feet",
+      "importance": 0.121662
+    },
+    {
+      "feature": "zip_price_index_oof",
+      "importance": 0.080743
+    },
+    {
+      "feature": "family_type",
+      "importance": 0.070505
+    },
+    {
+      "feature": "dist_midtown_km",
+      "importance": 0.06335
+    },
+    {
+      "feature": "borough_ohe_4",
+      "importance": 0.06144
+    },
+    {
+      "feature": "numfloors",
+      "importance": 0.042215
+    },
+    {
+      "feature": "borough_ohe_1",
+      "importance": 0.03845
+    },
+    {
+      "feature": "borough_ohe_0",
+      "importance": 0.005202
+    },
+    {
+      "feature": "borough_ohe_2",
+      "importance": 0.002186
+    },
+    {
+      "feature": "borough_ohe_3",
+      "importance": 0.001251
+    },
+    {
+      "feature": "borough_ohe_5",
+      "importance": 0.0
+    }
+  ],
+  "hdfs_predictions": "hdfs://localhost:9000/nyc-property/analytics/mllib_baseline_predictions",
+  "total_seconds": 185.97,
+  "note": "Baseline MLlib memakai fitur, target, dan split yang sama dengan XGBoost; perbedaan metrik mencerminkan algoritma, bukan data."
+}

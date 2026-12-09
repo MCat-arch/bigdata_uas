@@ -1,0 +1,3 @@
+model,n_features,validation_mae,validation_rmse,validation_r2,test_mae,test_rmse,test_r2,delta_mae_validation,improvement_pct_validation,delta_mae_test,improvement_pct_test
+A_tanpa_zip,8,248387.91,447412.01,0.8574,313249.47,1000355.26,0.5634,18247.87,7.35,18960.29,6.05
+B_dengan_zip,9,230140.04,422055.72,0.8731,294289.18,981299.7,0.5799,,,,
